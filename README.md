@@ -1,5 +1,6 @@
 <p align="center">
 <a href="https://runie67.vercel.app"><img src="https://img.shields.io/badge/Portfolio-black?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio"></a>
+<a href="https://rahah.onrender.com"><img src="https://img.shields.io/badge/Study_with_Rahah-1d9bf0?style=flat-square" alt="Study with Rahah"></a>
 <a href="https://www.linkedin.com/in/808kirai"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 <a href="mailto:runiejames@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
 <a href="https://developer.nvidia.com"><img src="https://img.shields.io/badge/NVIDIA_Developer-76B900?style=flat-square&logo=nvidia&logoColor=white" alt="NVIDIA Developer"></a>
@@ -8,6 +9,8 @@
 * Software engineering student at **Multimedia University of Kenya**, graduating in 2029.
 
 * I build AI tools integrated with **LLMs** (Claude, Gemma, Nemotron), **computer vision** and **FastAPI**, and I'm a member of the **NVIDIA Developer Program**.
+
+* Founder of [Study with Rahah](https://rahah.onrender.com), an AI study platform for Kenyan students.
 
 * More at [runie67.vercel.app](https://runie67.vercel.app).
 
